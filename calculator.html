@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calc.css">
+</head>
+
+<body>
+    <div id="cont">
+
+        <input type="text" disabled id="calcInp"> <br>
+
+        <button id="but1" onclick="showNum(0)">0</button>
+        <button onclick="showNum(1)">1</button>
+        <button onclick="showNum(2)">2</button>
+        <button onclick="showNum(3)">3</button> <br>
+
+        <button onclick="showNum(4)">4</button>
+        <button onclick="showNum(5)">5</button>
+        <button onclick="showNum(6)">6</button>
+        <button onclick="showNum(7)">7</button> <br>
+
+        <button onclick="showNum(8)">8</button>
+        <button onclick="showNum(9)">9</button>
+        <button onclick="showNum('+')">+</button>
+        <button onclick="showNum('-')">-</button> <br>
+
+        <button onclick="showNum('*')">*</button>
+        <button onclick="showNum('/')">/</button>
+        <button onclick="calc()">=</button>
+        <button onclick="clearCalc()">C</button>
+
+    </div>
+    <script>
+        function showNum(number) {
+            document.getElementById('calcInp').value += number;
+        }
+
+        function calc() {
+            let answer = eval(document.getElementById('calcInp').value);
+            document.getElementById('calcInp').value = answer;
+        }
+
+        function clearCalc() {
+            document.getElementById('calcInp').value = '';
+        }
+
+    </script>
+</body>
+
+</html>
